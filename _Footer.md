@@ -1,1 +1,1 @@
-© 2022, Black Pearl Origin and it's contributor
+© 2022, Black Pearl Origin and it's contributors
