@@ -1,14 +1,14 @@
-## Introduction:
+## Introduction
 The BPO Plugin System is a powerful framework that allows developers to extend the functionality of BPO using Lua scripts. This documentation provides an overview of the BPO Plugin System, its requirements, and guidelines for developing plugins.
 
-## System Requirements:
+## System Requirements
 To use the BPO Plugin System, ensure that you meet the following requirements:
 
 1. BPO Platform: The BPO Plugin System is designed to work with BPO. Make sure you have a compatible version of BPO installed.
 
 2. Lua: The BPO Plugin System utilizes the Lua programming language. Familiarity with Lua is required to develop plugins effectively.
 
-## Plugin Development Guidelines:
+## Plugin Development Guidelines
 When developing plugins for the BPO Plugin System, please adhere to the following guidelines:
 
 1. Single File: Although it is not mandatory, it is recommended to keep the plugin code in a single file for easier management.
@@ -77,5 +77,5 @@ PluginReturn = json.serialize(ret_table)
 ```
 In this example, the plugin gathers games from a hypothetical API. The plugin performs some operations, creates a result object, serializes it as JSON, and assigns it to the PluginReturn global variable.
 
-## Conclusion:
+## Conclusion
 The BPO Plugin System provides a flexible framework for extending the functionality of BPO. By following the guidelines outlined in this documentation, developers can create powerful plugins using Lua scripts. The plugin schema, returning values through PluginReturn, and adherence to best practices ensure seamless integration with BPO.
