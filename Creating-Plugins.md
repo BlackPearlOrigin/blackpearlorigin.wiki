@@ -35,6 +35,17 @@ When developing plugins for the BPO Plugin System, please adhere to the followin
 
 4. Returning Values: To send a value from the plugin to the BPO backend, create a global variable named PluginReturn and store the value in a serialized JSON format. BPO will read this variable and process the returned value accordingly.
 
+5. Plugin Info: To make BPO find that a plugin exists, the plugin must contain a file named `plugin_info.json` on the same folder where the plugin is placed, the data must be formatted the way below:
+
+```json
+{
+  "name": "Plugin Name",
+  "description": "This is a sample plugin on the docs!"
+  "author": "Mr Deez",
+  "source": "https://example.com"
+}
+```
+
 Example Plugin Code:
 Consider the following example as a basic template for developing a plugin within the BPO Plugin System:
 
