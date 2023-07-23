@@ -88,5 +88,12 @@ PluginReturn = json.serialize(ret_table)
 ```
 In this example, the plugin gathers games from a hypothetical API. The plugin performs some operations, creates a result object, serializes it as JSON, and assigns it to the PluginReturn global variable.
 
+## Installing Plugins
+
+Currently there is no in-app way to install plugins to BPO, But it is possible to do it manually by copying the plugin files (plugin.lua + plugin_info.json) into:
+
+- macOS/Linux: `~/.local/share/io.github.blackpearlorigin/plugins/<plugin-name>`
+- Windows: `%localappdata%\io.github.blackpearlorigin\plugins\<plugin-name>`
+
 ## Conclusion
 The BPO Plugin System provides a flexible framework for extending the functionality of BPO. By following the guidelines outlined in this documentation, developers can create powerful plugins using Lua scripts. The plugin schema, returning values through PluginReturn, and adherence to best practices ensure seamless integration with BPO.
